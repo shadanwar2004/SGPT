@@ -6,9 +6,40 @@
 body {
     margin: 0;
     padding: 0;
+    background-color: #212121;
 }
 
 .app {
     background-color: #212121;
     display: flex;
+}
+
+.app .menuBtn {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    margin: 0;
+    z-index: 1100;
+    border: none;
+}
+
+.app .sidebar { padding-top: 50px; box-sizing: border-box; height: 100dvh; flex-shrink: 0; }
+.app.closed .sidebar { display: none; }
+.app .chatWindow { height: 100dvh; min-width: 0; }
+.app .navbar { padding-left: 40px; box-sizing: border-box; }
+.app .inputBox input { box-sizing: border-box; padding-right: 55px; }
+
+@media (max-width: 768px) {
+    .app .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 80%;
+        max-width: 300px;
+        z-index: 1050;
+        box-shadow: 4px 0 20px rgba(0, 0, 0, 0.6);
+    }
+    .app .chatInput { padding: 0 10px; box-sizing: border-box; }
+    .app .userMessage { margin-left: auto; max-width: 85%; }
+    .app .dropDown { right: 1rem; }
 }
