@@ -15,19 +15,36 @@ body {
 }
 
 .app .menuBtn {
-    position: fixed;
-    top: 10px;
-    left: 10px;
-    margin: 0;
-    z-index: 1100;
-    border: none;
+    top: 8px;
+    left: 8px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border-radius: 8px;
 }
+
+.app .menuBtn i { font-size: 20px; }
 
 .app .sidebar { padding-top: 50px; box-sizing: border-box; height: 100dvh; flex-shrink: 0; }
 .app.closed .sidebar { display: none; }
 .app .chatWindow { height: 100dvh; min-width: 0; }
-.app .navbar { padding-left: 40px; box-sizing: border-box; }
+
+.app .navbar {
+    min-height: 56px;
+    padding-left: 56px;
+    padding-right: 8px;
+    box-sizing: border-box;
+}
+
 .app .inputBox input { box-sizing: border-box; padding-right: 55px; }
+.app .navbar span { margin: 0; }
+.app .userIconDiv { margin: 0 8px; display: flex; align-items: center; }
+.app .userIcon { width: 30px; height: 30px; }
+
 
 @media (max-width: 768px) {
     .app .sidebar {
@@ -42,4 +59,6 @@ body {
     .app .chatInput { padding: 0 10px; box-sizing: border-box; }
     .app .userMessage { margin-left: auto; max-width: 85%; }
     .app .dropDown { right: 1rem; }
+
+    .app h1 { font-size: 1.6rem; }
 }
