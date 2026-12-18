@@ -144,3 +144,47 @@ body, .app, .app .chatWindow { background: var(--bg); }
 /* scrollbars */
 .app ::-webkit-scrollbar { width: 8px; }
 .app ::-webkit-scrollbar-thumb { background: rgba(166, 60, 255, 0.5); border-radius: 8px; }
+
+/* ===== sidebar blends into the page, menu button sits inside it ===== */
+.app .sidebar {
+    background: var(--bg);
+    border-right: 1px solid rgba(166, 60, 255, 0.18);
+    padding-top: 60px;
+}
+
+.app .menuBtn {
+    top: 10px;
+    left: 12px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background: transparent;
+}
+.app .menuBtn:hover { background: rgba(166, 60, 255, 0.2); }
+.app .menuBtn:focus-visible { box-shadow: 0 0 0 2px var(--cyan); }
+
+.app .logo { border-radius: 50%; width: 30px; height: 30px; background: none; }
+
+/* only leave room for the menu button when the sidebar is closed (or on phones) */
+.app .navbar { padding-left: 12px; }
+.app.closed .navbar { padding-left: 64px; }
+
+@media (max-width: 768px) {
+    .app .navbar { padding-left: 64px; }
+    .app .sidebar { background: var(--panel); }
+}
+
+/* ===== deeper black ===== */
+:root {
+    --bg: #010005;
+    --panel: #04030c;
+    --card: #090717;
+}
+
+body, .app, .app .chatWindow, .app .sidebar { background: #010005; }
+
+.app .sidebar { border-right: 1px solid rgba(166, 60, 255, 0.15); }
+.app .inputBox input { background: rgba(120, 90, 255, 0.07); }
+.app .dropDown { background: #090717; }
