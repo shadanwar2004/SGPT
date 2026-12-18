@@ -77,8 +77,7 @@ function ChatWindow() {
             }
             <Chat></Chat>
 
-            <ScaleLoader color="#fff" loading={loading}>
-            </ScaleLoader>
+            <ScaleLoader color="#22e5ff" loading={loading} />
             
             <div className="chatInput">
                 {error && <p className="info" role="alert">{error}</p>}

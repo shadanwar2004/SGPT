@@ -62,3 +62,85 @@ body {
 
     .app h1 { font-size: 1.6rem; }
 }
+
+/* ===== Neon theme: purple, cyan, gold on deep navy ===== */
+:root {
+    --bg: #050414;
+    --panel: #0a0820;
+    --card: #120f33;
+    --purple: #a63cff;
+    --blue: #3b82f6;
+    --cyan: #22e5ff;
+    --gold: #ffb21a;
+    --orange: #ff7a00;
+    --text: #ece9ff;
+    --muted: #9b95c9;
+}
+
+body, .app, .app .chatWindow { background: var(--bg); }
+.app * { color: var(--text); }
+
+/* sidebar */
+.app .sidebar {
+    background: var(--panel);
+    border-right: 1px solid rgba(166, 60, 255, 0.25);
+}
+.app .sidebar button {
+    border: 1px solid rgba(166, 60, 255, 0.5);
+    border-radius: 10px;
+}
+.app .sidebar button:hover {
+    background: linear-gradient(135deg, rgba(166, 60, 255, 0.25), rgba(34, 229, 255, 0.15));
+}
+.app .logo { background: none; border-radius: 8px; width: 32px; height: 32px; }
+.app .history li { color: var(--muted); }
+.app .history li:hover {
+    background: rgba(166, 60, 255, 0.15);
+    border-radius: 10px;
+}
+.app .highlighted {
+    background: rgba(166, 60, 255, 0.2);
+    border-left: 3px solid var(--gold);
+    border-radius: 10px;
+}
+.app .fa-trash:hover { color: var(--orange) !important; }
+.app .sign { border-top: 1px solid rgba(166, 60, 255, 0.3); color: var(--muted); }
+.app .sign p { color: var(--muted); }
+
+/* top bar */
+.app .menuBtn:hover i, .app #submit i:hover { color: var(--gold); }
+.app .userIcon { background: linear-gradient(135deg, var(--purple), var(--cyan)); }
+.app .dropDown { background: var(--card); border: 1px solid rgba(166, 60, 255, 0.4); }
+.app .dropDownItem:hover { background: rgba(166, 60, 255, 0.2); }
+
+/* chat */
+.app .chatWindow h1 {
+    background: linear-gradient(90deg, var(--purple), var(--cyan));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+.app .userMessage {
+    background: linear-gradient(135deg, #6a2cff, #2f6bff);
+    box-shadow: 0 0 14px rgba(106, 44, 255, 0.35);
+}
+.app .gptDiv a { color: var(--cyan); }
+.app .hljs { border: 1px solid rgba(166, 60, 255, 0.35); }
+
+/* input */
+.app .inputBox input {
+    background: rgba(120, 90, 255, 0.1);
+    border: 1px solid rgba(166, 60, 255, 0.4);
+}
+.app .inputBox input:focus {
+    border-color: var(--cyan);
+    box-shadow: 0 0 12px rgba(34, 229, 255, 0.35);
+}
+.app .inputBox input::placeholder { color: var(--muted); }
+.app #submit i { color: var(--cyan); }
+.app .info, .app .info * { color: var(--muted); }
+
+/* scrollbars */
+.app ::-webkit-scrollbar { width: 8px; }
+.app ::-webkit-scrollbar-thumb { background: rgba(166, 60, 255, 0.5); border-radius: 8px; }
